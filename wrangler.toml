@@ -1,0 +1,9 @@
+name = "snowy-poetry-636a"
+main = "worker.js"
+compatibility_date = "2026-12-12"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "moon-shots"
+database_id = "46a360b2-f646-4edd-8f8b-8f2fab4efca4"
