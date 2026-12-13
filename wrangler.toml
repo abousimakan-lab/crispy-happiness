@@ -1,5 +1,5 @@
 name = "snowy-poetry-636a"
-main = "worker.js"
+main = "moon-shots-global-v2.js"
 compatibility_date = "2026-12-12"
 workers_dev = true
 
