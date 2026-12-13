@@ -1,5 +1,5 @@
 name = "jeu"
-main = "moon-shots-global-v2.js"
+main = "moon-shots-visuel-v3.js"
 compatibility_date = "2026-12-12"
 workers_dev = true
 
