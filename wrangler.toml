@@ -1,5 +1,5 @@
 name = "jeu"
-main = "moon-shots-sensibilite-v6.js"
+main = "worker.js"
 compatibility_date = "2026-12-12"
 workers_dev = true
 
