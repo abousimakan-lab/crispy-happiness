@@ -4,7 +4,7 @@ const HTML = "<!doctype html><html lang=\"fr\"><head><meta charset=\"utf-8\"><me
 const W=360,H=420,PW=112,PY=369,R=9,DT=1/120;
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const mult=n=>Math.min(7,1+.072*n+.0023*n*n);
-const speed=n=>294*mult(n);
+const speed=n=>220*mult(n);
 function random(s){let x=s.seed|0;x^=x<<13;x^=x>>>17;x^=x<<5;s.seed=x>>>0;return s.seed/4294967296}
 function launch(s){s.x=s.p+56;s.y=PY-R;const a=(.30+random(s)*.38)*(random(s)<.5?-1:1);s.vx=speed(s.score)*Math.sin(a);s.vy=-speed(s.score)*Math.cos(a);s.ready=1;}
 function game(seed){let s={seed:seed||1,p:124,x:180,y:345,vx:0,vy:0,score:0,lives:2,ready:0,tick:0};launch(s);return s}
